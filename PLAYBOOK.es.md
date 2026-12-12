@@ -1,9 +1,9 @@
 # Dale movimiento a tu cómic
 
-El kit usa el mismo motor para los dos episodios. Para crear otro, modifica el manifiesto y sustituye los archivos de ilustración y de voz.
+El kit usa el mismo motor para los cuatro episodios. Para crear otro, modifica el manifiesto y sustituye los archivos de ilustración y de voz.
 
 ```text
-Historia → escenas en JPEG + grabaciones de voz → manifiesto → hoja de muestras → MP4
+Mensaje → historia → escenas JPEG y voz → MP4 de revisión → prueba de comprensión → MP4 aprobado
 ```
 
 ## Antes de empezar
@@ -15,8 +15,9 @@ El ejemplo se montó en Linux con Python 3.12, Pillow 10.2 y FFmpeg 6.1. El mont
 | Ruta | Uso |
 |---|---|
 | `motor.py` | Lee las escenas, anima el encuadre, monta las intervenciones de voz y exporta el vídeo |
+| `conferir_mensagem.py` | Libera el corte asociado a una revisión de comprensión completa |
 | `requirements.txt` | Dependencia para el montaje |
-| `episodios/eddie-devagar-v2/` | Primer episodio, con su manifiesto, ilustraciones y grabaciones de voz |
+| `episodios/eddie-devagar-v3/` | Primer episodio, con su manifiesto, ilustraciones y grabaciones de voz |
 | `episodios/ultimo-trem-v2/` | Segundo episodio, con el mismo formato |
 | `guia/` | Guía en tres idiomas y cortos listos para ver |
 
@@ -31,16 +32,16 @@ python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt
 mkdir -p saida
-python3 motor.py episodios/eddie-devagar-v2/episodio.json --check
+python3 motor.py episodios/eddie-devagar-v3/episodio.json --check
 ```
 
-La validación debe indicar que hay seis escenas y mostrar el mensaje `entradas válidas`.
+La validación debe indicar que hay trece escenas y mostrar el mensaje `entradas válidas`.
 
 ## 2. Crea la secuencia
 
 🧠 Abre Codex y usa GPT‑6.2 Astra con tu suscripción. Usa esta solicitud como punto de partida.
 
-> Lee el README y el manifiesto de uno de los episodios. Convierte mi idea en una historia con un conflicto inicial, una secuencia de acciones y una resolución que se entienda al ver la imagen. Para cada viñeta, sugiere la composición visual, la frase narrada y el punto de enfoque de la cámara. Reserva los bocadillos para diálogos breves. Usa las imágenes y grabaciones que te proporcione. Mi historia es [tu idea].
+> Usa GPT-6.2 Astra en Codex. Lee AGENTS.md y el PLAYBOOK. Mi idea: [tu historia]. Antes de dividirla en viñetas, propón en una frase lo que el público debe entender. Define qué conflicto abre el video, qué pistas deben aparecer y por qué ocurre el desenlace. Guarda la ficha en mensagem.json antes de escribir la narración. Escribe la narración de corrido, luego separa las intervenciones por escena y monta un MP4 para revisión con mis imágenes y grabaciones. Usa la prueba de comprensión del PLAYBOOK para aprobar la publicación de la versión final.
 
 Crea `episodios/minha-historia/` y guarda allí las ilustraciones, las grabaciones y el manifiesto `episodio.json`. Un manifiesto de una sola escena tiene este aspecto.
 
@@ -100,6 +101,49 @@ Con el episodio nuevo en la carpeta indicada, usa estos comandos para revisarlo 
 python3 motor.py episodios/minha-historia/episodio.json --size 540 --sheet saida/minha-historia.jpg
 python3 motor.py episodios/minha-historia/episodio.json --out saida/minha-historia.mp4
 ```
+
+## 5. Comprueba si el mensaje llegó
+
+Antes de empezar la producción, escribe en `mensagem.json` las cuatro respuestas de abajo. Deja la ficha en manos de quienes preparan y revisan el video.
+
+| Qué definir | Qué registrar |
+|---|---|
+| Gancho | Qué conflicto o pregunta debe captar el público en los primeros cinco segundos y por qué importa. |
+| Mensaje | Una frase que exprese qué debe entender el público después de ver el video. |
+| Causa | La secuencia que une la pista inicial, la acción decisiva y la consecuencia, con la escena que permite ver u oír cada conexión. |
+| Desenlace | La frase o imagen que responde a la pregunta planteada al principio. |
+
+```json
+{
+  "gancho": "Qué capta la atención al principio.",
+  "mensagem": "La idea que debe quedar.",
+  "causa": "La pista, la acción y la consecuencia.",
+  "desfecho": "La escena que responde al inicio."
+}
+```
+
+En **Eddie**, la regla plantea la pregunta de cómo gana. La mirada prepara la pista. El celular ayuda a entender el reflejo. El final debe dejar claro que pensar antes de actuar le cuesta un instante al rival. En **El último tren**, el público debe ver u oír desde el principio que el maquinista solo se detiene si ve la luz de la señal. Así, el farol de Rosa cobra sentido antes de que oigamos los frenos. El reloj detenido puede marcar la hora, pero el tren se detiene gracias a la luz.
+
+### Haz la prueba con el MP4 final
+
+1. ⚙️ Prepara el formulario para el montaje que se va a ver.
+
+   ```bash
+   python3 conferir_mensagem.py saida/minha-historia.mp4 mensagem.json --preparar > revisao.json
+   ```
+
+2. 🧠 Envía solo el MP4 y las cuatro preguntas del formulario a alguien del público objetivo que no tenga contexto previo. Pídele que vea los primeros cinco segundos sin sonido y responda sobre el gancho. Luego, que reinicie y vea el vídeo completo con sonido. Registra cada respuesta con las propias palabras de la persona y pídele que señale la escena, el instante o la frase que la sustenta. Puede decir si algo le resultó confuso. Haz la revisión sin mostrarle la ficha, el guion ni las respuestas esperadas.
+
+3. 🧠 Quien verifica la revisión compara las respuestas registradas con `mensagem.json`. Registra el nombre de quien vio el vídeo en `revisor`, el de quien verifica en `responsavel_pela_conferencia` y si la revisión fue a ciegas en `assistiu_sem_ver_a_ficha`. Completa `corresponde_a_ficha` para cada punto. Acepta otras palabras que mantengan el sentido e identifiquen la misma causa. Si la persona que vio el video dice que no entendió, se limita a repetir las acciones, atribuye el final a una causa equivocada o llena un vacío con una suposición, marca `false`. Corrige la frase o la imagen donde la historia dejó de mostrar la conexión y repite la prueba con otra persona o en una sesión nueva. Una puntuación alta o una transcripción fiel no sustituye la prueba.
+
+4. ⚙️ Autoriza la copia para su publicación solo después de registrar las cuatro respuestas.
+
+   ```bash
+   python3 conferir_mensagem.py saida/minha-historia.mp4 mensagem.json revisao.json \
+     --liberar aprovados/minha-historia-v1.mp4
+   ```
+
+   La salida debe mostrar `Revisão de compreensão aprovada para este MP4`. Si la revisión está incompleta, alguna respuesta queda sin marcar como acorde con la ficha o el MP4 o la ficha cambian, el comando termina con un error y no crea la copia. Usa la copia aprobada para publicar. Para un nuevo corte aprobado, elige otro destino, como `aprovados/minha-historia-v2.mp4`. Si el destino ya existe, el comando conserva la versión anterior y devuelve un error. El programa comprueba el registro y los archivos. Quien ve el video demuestra lo que entendió y otra persona compara sus respuestas con la ficha.
 
 ## Volver a ejecutar el renderizado
 

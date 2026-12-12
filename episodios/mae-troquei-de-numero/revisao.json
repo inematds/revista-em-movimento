@@ -1,0 +1,33 @@
+{
+  "sha256_video": "2e66f2162b5956e6b99b2177e390e176bb0524f2571f350125b6fdb5e78625ae",
+  "sha256_ficha": "f945505e3f7f8beb77fd365c95b7db51a84bfd7996eb2c1f0816b9d916cb72fb",
+  "revisor": "Revisor IA independente, contexto novo (12/12/2026, 3ª rodada; som lido por transcrição)",
+  "responsavel_pela_conferencia": "Claude, sessão de edição",
+  "assistiu_sem_ver_a_ficha": true,
+  "respostas": {
+    "gancho": {
+      "pergunta": "Nos primeiros 5 segundos sem som, que problema você espera ver resolvido e o que está em jogo?",
+      "resposta": "Saber se é golpe e se ela cai; está em jogo o dinheiro dela.",
+      "evidencia_no_video": "0–5 s, balão 'Mãe, troquei de número'",
+      "corresponde_a_ficha": true
+    },
+    "mensagem": {
+      "pergunta": "Depois de assistir, o que o filme te fez entender, em uma frase sua?",
+      "resposta": "Se um filho de número novo pedir dinheiro, ligue para o número antigo antes de mandar.",
+      "evidencia_no_video": "27–32 s",
+      "corresponde_a_ficha": true
+    },
+    "causa": {
+      "pergunta": "Por que o desfecho aconteceu? Conte a sequência de causa e efeito.",
+      "resposta": "O golpista copia a foto e pede dinheiro; ela quase paga, liga para o número antigo, o filho nega a troca, ela bloqueia e não perde nada.",
+      "evidencia_no_video": "5–26 s",
+      "corresponde_a_ficha": true
+    },
+    "desfecho": {
+      "pergunta": "O que, no final, respondeu à pergunta do começo? Aponte a cena.",
+      "resposta": "O filho ao telefone desfaz a dúvida; o celular bloqueado mostra que ela se salvou.",
+      "evidencia_no_video": "16–26 s",
+      "corresponde_a_ficha": true
+    }
+  }
+}

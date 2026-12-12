@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cómic en Movimiento · INEMA.CLUB</title>
-<meta name="description" content="Cómic en Movimiento es un kit gratuito de INEMA para convertir una historia en un corto vertical narrado con la estética de un cómic. Tú aportas las ilustraciones y la voz, y el programa anima el encuadre, monta los subtítulos y exporta el video. Los dos episodios terminados muestran cómo el mismo programa sirve para contar historias distintas.">
+<meta name="description" content="¿Tienes una historia en mente? Con este kit gratis de INEMA, se convierte en un video vertical con estilo de cómic, con un dibujo y una frase para cada parte.">
 <meta property="og:title" content="Cómic en Movimiento">
 <meta property="og:image" content="https://inematds.github.io/revista-em-movimento/guia/assets/banner-es.jpg">
 <link rel="canonical" href="https://inematds.github.io/revista-em-movimento/guia/es/">
@@ -208,12 +208,13 @@
   /* vídeos */
   .video16{margin-top:26px;position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:860px}
   .video16 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:26px}
+  .videos{display:grid;grid-template-columns:repeat(4,minmax(0,260px));gap:16px;margin-top:26px}
   .short{margin:0}
   .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
   .short img{width:100%;height:100%;object-fit:cover;display:block}
   .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
   .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+  .short .ideia{display:block;margin-top:5px;font:400 .95rem/1.45 Inter,sans-serif}
 
   /* medido */
   .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
@@ -304,7 +305,7 @@
 </div></div>
 <header class="hero" id="top"><div class="wrap">
   <div class="h-top"><h1><span class="marcao"><span class="nm">Cómic en Movimiento</span></span><span class="manchete"><span class="l">Ya tienes la historia.</span> <span class="l">Dibújala en viñetas.</span> <span class="l"><em>Dale vida a tu cómic.</em></span></span></h1>
-  <p class="lead">Dale movimiento a tus cómics. Mira dos cortos narrados y usa el kit para montar el tuyo.</p></div>
+  <p class="lead">¿Tienes una historia en mente? Conviértela en un video que todos puedan entender, aunque no sepas dibujar ni editar.</p></div>
   <figure class="f2"><img src="../assets/banner-es.jpg" alt="Cómic en Movimiento" width="1400" height="788"></figure>
   <div class="h-bot"><div class="cta"><a class="btn" href="#video">Ver los cortos</a>
   <a class="btn ghost" href="#comecar">Abrir el kit</a></div></div>
@@ -312,14 +313,16 @@
 </div></header>
 <main>
 <section id="resumo"><div class="wrap"><div class="col">
-  <p>Cómic en Movimiento es un kit gratuito de INEMA para convertir una historia en un corto vertical narrado con la estética de un cómic. Tú aportas las ilustraciones y la voz, y el programa anima el encuadre, monta los subtítulos y exporta el video. Los dos episodios terminados muestran cómo el mismo programa sirve para contar historias distintas.</p>
+  <p>Muchas buenas historias se pierden porque contarlas en video parece difícil. Con este kit gratis de INEMA, divides la historia en partes, pones un dibujo y una frase para cada una, y el programa arma un video vertical con estilo de cómic. Puedes usar tus propios dibujos o pedirle a la IA que los haga, como en los ejemplos. Sirve para guardar una historia familiar, alertar a alguien sobre una estafa o contar un cuento.</p>
 </div></div></section>
 <section id="video"><div class="wrap">
-  <h2>Mira los dos cortos</h2><p>Los cortos tienen audio y subtítulos en portugués.</p>
+  <h2>Mira los cortos para entender la idea</h2><p>Son cuatro cortos. Empieza por los dos primeros, que cuentan historias de la vida cotidiana. El audio y los subtítulos están en portugués.</p>
   <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
   <div class="videos">
-  <figure class="short" id="eddie-devagar"><video controls playsinline preload="none" width="540" height="960" style="width:min(100%,320px);height:auto;display:block;margin:auto" poster="../assets/eddie-devagar-v2.jpg" aria-label="El pistolero más lento del Oeste"><source src="../assets/eddie-devagar-v2.mp4" type="video/mp4"><source src="../assets/eddie-devagar-v2.webm" type="video/webm"><track kind="captions" src="../assets/eddie-devagar-v2.vtt" srclang="pt-BR" label="Português"></video><figcaption>El pistolero más lento del Oeste</figcaption></figure>
-<figure class="short" id="ultimo-trem"><video controls playsinline preload="none" width="540" height="960" style="width:min(100%,320px);height:auto;display:block;margin:auto" poster="../assets/ultimo-trem-v2.jpg" aria-label="El último tren de Santa Poeira"><source src="../assets/ultimo-trem-v2.mp4" type="video/mp4"><source src="../assets/ultimo-trem-v2.webm" type="video/webm"><track kind="captions" src="../assets/ultimo-trem-v2.vtt" srclang="pt-BR" label="Português"></video><figcaption>El último tren de Santa Poeira</figcaption></figure>
+<figure class="short" id="historia-da-vo"><video controls playsinline preload="none" width="540" height="960" style="width:min(100%,320px);height:auto;display:block;margin:auto" poster="../assets/historia-da-vo.jpg" aria-label="La historia que contaba la abuela"><source src="../assets/historia-da-vo.mp4" type="video/mp4"><source src="../assets/historia-da-vo.webm" type="video/webm"><track kind="captions" src="../assets/historia-da-vo.vtt" srclang="pt-BR" label="Português"></video><figcaption>La historia que contaba la abuela<span class="ideia">Guardar: el nieto graba a su abuela y la historia que ella cuenta se convierte en una película familiar.</span></figcaption></figure>
+<figure class="short" id="mae-troquei-de-numero"><video controls playsinline preload="none" width="540" height="960" style="width:min(100%,320px);height:auto;display:block;margin:auto" poster="../assets/mae-troquei-de-numero.jpg" aria-label="Mamá, cambié de número"><source src="../assets/mae-troquei-de-numero.mp4" type="video/mp4"><source src="../assets/mae-troquei-de-numero.webm" type="video/webm"><track kind="captions" src="../assets/mae-troquei-de-numero.vtt" srclang="pt-BR" label="Português"></video><figcaption>Mamá, cambié de número<span class="ideia">Alertar: una llamada evita una estafa por celular.</span></figcaption></figure>
+<figure class="short" id="eddie-devagar"><video controls playsinline preload="none" width="540" height="960" style="width:min(100%,320px);height:auto;display:block;margin:auto" poster="../assets/eddie-devagar-v3.jpg" aria-label="El pistolero más lento del Oeste"><source src="../assets/eddie-devagar-v3.mp4" type="video/mp4"><source src="../assets/eddie-devagar-v3.webm" type="video/webm"><track kind="captions" src="../assets/eddie-devagar-v3.vtt" srclang="pt-BR" label="Português"></video><figcaption>El pistolero más lento del Oeste<span class="ideia">Contar un cuento: por qué el pistolero que deja que el otro empiece siempre gana.</span></figcaption></figure>
+<figure class="short" id="ultimo-trem"><video controls playsinline preload="none" width="540" height="960" style="width:min(100%,320px);height:auto;display:block;margin:auto" poster="../assets/ultimo-trem-v2.jpg" aria-label="El último tren de Santa Poeira"><source src="../assets/ultimo-trem-v2.mp4" type="video/mp4"><source src="../assets/ultimo-trem-v2.webm" type="video/webm"><track kind="captions" src="../assets/ultimo-trem-v2.vtt" srclang="pt-BR" label="Português"></video><figcaption>El último tren de Santa Poeira<span class="ideia">Contar un cuento: Rosa necesita hacer que el último tren se detenga.</span></figcaption></figure>
   </div>
 </div></section>
 <section id="quem"><div class="wrap"><h2>Es para ti si…</h2><div class="publicos"><article class="pub"><h3>Dibujas cómics</h3><p>Mira cómo la cámara puede guiar la mirada sin ocultar tus ilustraciones.</p></article>
@@ -331,15 +334,15 @@
 <article class="passo"><header><span class="n">2</span><h3>Prepara las ilustraciones y la voz</h3></header><p>Prepara una imagen por viñeta y graba la frase que acompaña esa acción.</p></article>
 <article class="passo"><header><span class="n">3</span><h3>Monta y revisa</h3></header><p>El programa acerca la cámara, sincroniza la narración y exporta el archivo de video. Míralo para comprobar si cada corte ayuda a entender la historia.</p></article></div>
 </div></section>
-<section id="partes"><div class="wrap"><h2>Cómo se prepara el giro en las viñetas</h2><p>Mira cómo el orden de las imágenes prepara el final de cada corto.</p><div class="story-demo">
-<article class="bloco"><figure><div><img src="../../episodios/eddie-devagar-v2/novo-02.jpg" alt="La mirada de Eddie" width="444" height="558" loading="lazy"><img src="../../episodios/eddie-devagar-v2/novo-03.jpg" alt="La mano del rival" width="444" height="558" loading="lazy"><img src="../../episodios/eddie-devagar-v2/novo-04.jpg" alt="El móvil ya en la mano" width="444" height="558" loading="lazy"></div><figcaption>La mirada de Eddie</figcaption><button class="btn ghost" type="button" data-play="Repetir" data-pause="Pausar">Repetir</button></figure><div><h3>Eddie el Lento</h3><p>La mirada de Eddie parece un detalle. El móvil muestra cómo el cuerpo reacciona antes de que te des cuenta de lo que pasó.</p></div></article>
+<section id="partes"><div class="wrap"><h2>Cómo se prepara el giro en las viñetas</h2><p>Mira cómo el orden de las imágenes prepara el final de los dos cuentos del Viejo Oeste.</p><div class="story-demo">
+<article class="bloco"><figure><div><img src="../../episodios/eddie-devagar-v2/novo-02.jpg" alt="La mirada de Eddie" width="444" height="558" loading="lazy"><img src="../../episodios/eddie-devagar-v3/mao.jpg" alt="La mano del rival" width="444" height="558" loading="lazy"><img src="../../episodios/eddie-devagar-v2/novo-04.jpg" alt="El móvil ya en la mano" width="444" height="558" loading="lazy"></div><figcaption>La mirada de Eddie</figcaption><button class="btn ghost" type="button" data-play="Repetir" data-pause="Pausar">Repetir</button></figure><div><h3>Eddie el Lento</h3><p>La mirada de Eddie parece un detalle. El móvil muestra cómo el cuerpo reacciona antes de que te des cuenta de lo que pasó.</p></div></article>
 <article class="bloco"><figure><div><img src="../../episodios/ultimo-trem-v2/novo-05.jpg" alt="Nina guarda un sitio" width="444" height="558" loading="lazy"><img src="../../episodios/ultimo-trem-v2/novo-06.jpg" alt="El tren pasa junto a Rosa" width="444" height="558" loading="lazy"><img src="../../episodios/ultimo-trem/06.jpg" alt="Nina abraza a su padre" width="444" height="558" loading="lazy"></div><figcaption>Nina guarda un sitio</figcaption><button class="btn ghost" type="button" data-play="Repetir" data-pause="Pausar">Repetir</button></figure><div><h3>El último tren</h3><p>La niña que espera le da a Rosa un motivo para correr. Cuando pasa el tren, por un instante parece que Rosa llegó tarde.</p></div></article></div><table class="story-compare"><thead><tr><th scope="col">Corto</th><th scope="col">Lo que ves primero</th><th scope="col">Lo que cambia al final</th></tr></thead><tbody><tr><th scope="row">Eddie el Lento</th><td>Eddie mira la mano de su rival.</td><td>El móvil que cae le da sentido a la pista.</td></tr><tr><th scope="row">El último tren</th><td>Nina guarda un sitio para su padre.</td><td>El banco queda vacío cuando ella corre a abrazarlo.</td></tr></tbody></table></div></section>
 <section id="importantes"><div class="wrap"><h2>Lo que hace que la historia funcione</h2><div class="dupla"><article class="bloco"><h3>Deja que el escenario ayude a contar la historia</h3><p>Empieza con un plano general. Acerca la cámara cuando una expresión o un objeto sea importante.</p></article>
 <article class="bloco"><h3>Da tiempo para leer</h3><p>Reserva los globos para las frases cortas de diálogo. El texto del narrador va en el margen y acompaña la voz.</p></article></div></div></section>
 <section id="precisa"><div class="wrap"><h2>Lo que necesitas</h2><p>Para ver los cortos, solo necesitas un navegador. Para montar tu propio corto, usa una computadora con Python, Pillow (para componer las imágenes) y FFmpeg (para exportar el video). El kit se probó en Linux y se ejecuta localmente.</p></div></section>
 <section id="comecar"><div class="wrap"><div class="col"><h2>Empieza con un episodio terminado</h2>
   <p>Descarga el ZIP desde <a href="https://github.com/inematds/revista-em-movimento">GitHub</a> en Code → Download ZIP. Extráelo y abre la carpeta revista-em-movimento en Codex.</p>
-  <div class="pedido"><pre id="pedidoTxt" tabindex="0">Abre el kit Cómic en Movimiento y usa GPT-6.2 Astra en Codex. Lee el README, renderiza uno de los episodios y úsalo como modelo para esta historia: [tu idea]. Primero, muestra la secuencia de viñetas con una frase por viñeta e indica en qué debe centrarse la cámara. Después, usa mis imágenes y mi narración para montar el MP4.</pre>
+  <div class="pedido"><pre id="pedidoTxt" tabindex="0">Usa GPT-6.2 Astra en Codex. Lee AGENTS.md y el PLAYBOOK. Mi idea: [tu historia]. Antes de dividirla en viñetas, propón en una frase lo que el público debe entender. Define qué conflicto abre el video, qué pistas deben aparecer y por qué ocurre el desenlace. Guarda la ficha en mensagem.json antes de escribir la narración. Escribe la narración de corrido, luego separa las intervenciones por escena y monta un MP4 para revisión con mis imágenes y grabaciones. Usa la prueba de comprensión del PLAYBOOK para aprobar la publicación de la versión final. Envía solo el MP4 y las preguntas a una persona sin acceso a la ficha. Espera sus respuestas antes de liberar el corte.</pre>
   <button class="btn ghost" id="copiar" type="button"><span id="copiarTxt">Copiar la instrucción</span></button>
   <span id="aviso" role="status"></span></div>
   <div class="tresv"><a href="../../README.es.md">Abrir el kit</a>

@@ -1,0 +1,101 @@
+{
+  "titulo": "O segredo de Eddie Devagar",
+  "edicao": "01",
+  "cor": "#A63828",
+  "cenas": [
+    {
+      "arte": "rua.jpg",
+      "voz": "01.wav",
+      "texto": "Eddie nunca começava o duelo.",
+      "segundos": 5.208292
+    },
+    {
+      "arte": "../eddie-devagar/02.jpg",
+      "voz": "02.wav",
+      "texto": "Meio-dia. A rua era só de vocês dois.",
+      "segundos": 4.583292
+    },
+    {
+      "arte": "chapeu.jpg",
+      "voz": "03.wav",
+      "texto": "Ele inclina o chapéu.",
+      "segundos": 4.708292,
+      "balao": "Depois de você.",
+      "balao_y": 0.48,
+      "balao_lado": "direita",
+      "camera": [
+        0.35,
+        0.45
+      ],
+      "balao_em": 2.96
+    },
+    {
+      "arte": "saque.jpg",
+      "voz": "04a.wav",
+      "texto": "Você faz o primeiro movimento.",
+      "segundos": 1.625
+    },
+    {
+      "arte": "queda.jpg",
+      "voz": "04b.wav",
+      "texto": "Num piscar de olhos, cara na poeira.",
+      "segundos": 2.958
+    },
+    {
+      "arte": "garcom.jpg",
+      "voz": "05.wav",
+      "texto": "Um pistoleiro lento. Como ele ganhava?",
+      "segundos": 4.666625
+    },
+    {
+      "arte": "desafiantes.jpg",
+      "voz": "06.wav",
+      "texto": "Vinham de longe. O fim era o mesmo.",
+      "segundos": 4.749958
+    },
+    {
+      "arte": "../eddie-devagar-v2/novo-02.jpg",
+      "voz": "07.wav",
+      "texto": "Até que alguém reparou no olhar.",
+      "segundos": 4.083292
+    },
+    {
+      "arte": "mao.jpg",
+      "voz": "08.wav",
+      "texto": "Ele só olhava para a mão.",
+      "segundos": 2.874958
+    },
+    {
+      "arte": "celular.jpg",
+      "voz": "09.wav",
+      "texto": "Um celular escorrega da mesa.",
+      "segundos": 3.166625
+    },
+    {
+      "arte": "../eddie-devagar-v2/novo-04.jpg",
+      "voz": "10.wav",
+      "texto": "Sua mão pega antes de você pensar.",
+      "segundos": 3.958292
+    },
+    {
+      "arte": "reflexo.jpg",
+      "voz": "11.wav",
+      "texto": "Sua mão mexeu. Eddie só reagiu.",
+      "segundos": 5.916625
+    },
+    {
+      "arte": "chapeu.jpg",
+      "voz": "12.wav",
+      "texto": "Quem começa já perdeu um instante.",
+      "segundos": 3.874958,
+      "balao": "Depois de você.",
+      "balao_y": 0.48,
+      "balao_lado": "direita",
+      "camera": [
+        0.38,
+        0.46
+      ],
+      "balao_em": 1.7
+    }
+  ]
+}

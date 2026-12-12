@@ -1,0 +1,70 @@
+{
+  "titulo": "Mãe, troquei de número",
+  "edicao": "04",
+  "cor": "#B23A2E",
+  "cenas": [
+    {
+      "arte": "01.jpg",
+      "voz": "01.wav",
+      "texto": "Número novo, com a foto do filho.",
+      "segundos": 4.62,
+      "balao": "Mãe, troquei de número.",
+      "balao_y": 0.13,
+      "balao_lado": "direita"
+    },
+    {
+      "arte": "02.jpg",
+      "voz": "02.wav",
+      "texto": "Logo veio o pedido de dinheiro.",
+      "segundos": 4.36,
+      "balao": "Mãe, preciso de\nR$ 2 mil agora.",
+      "balao_y": 0.47,
+      "balao_lado": "esquerda",
+      "balao_em": 1.78
+    },
+    {
+      "arte": "03.jpg",
+      "voz": "03.wav",
+      "texto": "Ela quase mandou o dinheiro.",
+      "segundos": 3.86
+    },
+    {
+      "arte": "04.jpg",
+      "voz": "04.wav",
+      "texto": "Ela ligou para o número antigo.",
+      "segundos": 3.04
+    },
+    {
+      "arte": "05.jpg",
+      "voz": "05.wav",
+      "texto": "O filho atendeu.",
+      "segundos": 3.28,
+      "balao": "Mãe, eu não troquei de número.",
+      "balao_y": 0.0,
+      "balao_lado": "direita",
+      "balao_em": 1.26,
+      "camera": [
+        0.35,
+        0.5
+      ]
+    },
+    {
+      "arte": "06.jpg",
+      "voz": "06.wav",
+      "texto": "Era um golpista com a foto do filho.",
+      "segundos": 4.21
+    },
+    {
+      "arte": "07.jpg",
+      "voz": "07.wav",
+      "texto": "Número bloqueado. Dinheiro salvo.",
+      "segundos": 3.37
+    },
+    {
+      "arte": "08.jpg",
+      "voz": "08.wav",
+      "texto": "Ligue antes para o número que você já tem.",
+      "segundos": 5.96
+    }
+  ]
+}

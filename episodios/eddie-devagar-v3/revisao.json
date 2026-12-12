@@ -1,0 +1,33 @@
+{
+  "sha256_video": "eb2e1fc5c66b83a80b911844cfc7c7b9a21ac44f08337782b842938cffd1723f",
+  "sha256_ficha": "d221df1e6036c282df6ba21836209061ef7a46aa5402dbbcb51797cd8196f149",
+  "revisor": "Revisor IA independente, contexto novo (12/12/2026, 3ª rodada; som lido por transcrição)",
+  "responsavel_pela_conferencia": "Claude, sessão de edição",
+  "assistiu_sem_ver_a_ficha": true,
+  "respostas": {
+    "gancho": {
+      "pergunta": "Nos primeiros 5 segundos sem som, que problema você espera ver resolvido e o que está em jogo?",
+      "resposta": "Dois pistoleiros se encaram e Eddie nunca começa. Quero saber por que e como sobrevive; está em jogo a vida dele.",
+      "evidencia_no_video": "0–5 s, legenda 'Eddie nunca começava o duelo'",
+      "corresponde_a_ficha": true
+    },
+    "mensagem": {
+      "pergunta": "Depois de assistir, o que o filme te fez entender, em uma frase sua?",
+      "resposta": "Quem reage por reflexo pode ser mais rápido que quem precisa decidir começar.",
+      "evidencia_no_video": "42–51 s",
+      "corresponde_a_ficha": true
+    },
+    "causa": {
+      "pergunta": "Por que o desfecho aconteceu? Conte a sequência de causa e efeito.",
+      "resposta": "Eddie deixa o rival começar, olha a mão dele, o rival gasta um instante decidindo, a mão mexe, Eddie reage sem pensar e o rival cai.",
+      "evidencia_no_video": "14–19 s, 30–48 s",
+      "corresponde_a_ficha": true
+    },
+    "desfecho": {
+      "pergunta": "O que, no final, respondeu à pergunta do começo? Aponte a cena.",
+      "resposta": "'Sua mão mexeu. Eddie só reagiu' responde; 'Depois de você' fecha com outro sentido.",
+      "evidencia_no_video": "43–51 s",
+      "corresponde_a_ficha": true
+    }
+  }
+}

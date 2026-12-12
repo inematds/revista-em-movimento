@@ -6,19 +6,22 @@
 
 ## Qué es
 
-Revista em Movimento es un kit gratuito de INEMA para convertir una historia en un corto vertical narrado con estética de cómic. Tú aportas las ilustraciones y las grabaciones de voz, y el programa anima el encuadre, genera los subtítulos y exporta el vídeo. Los dos episodios terminados muestran cómo el mismo programa sirve para contar historias distintas.
+Muchas buenas historias se pierden porque contarlas en video parece difícil. Con este kit gratis de INEMA, divides la historia en partes, pones un dibujo y una frase para cada una, y el programa arma un video vertical con estilo de cómic. Puedes usar tus propios dibujos o pedirle a la IA que los haga, como en los ejemplos. Sirve para guardar una historia familiar, alertar a alguien sobre una estafa o contar un cuento.
 
-- [El pistolero más lento del Oeste](guia/assets/eddie-devagar-v2.mp4) — Eddie Devagar se enfrenta a un duelo al mediodía.
+- [La historia que contaba la abuela](guia/assets/historia-da-vo.mp4) — el nieto graba a su abuela y la historia se convierte en una película familiar.
+- [Mamá, cambié de número](guia/assets/mae-troquei-de-numero.mp4) — una llamada evita una estafa por celular.
+- [El pistolero más lento del Oeste](guia/assets/eddie-devagar-v3.mp4) — Eddie Devagar se enfrenta a un duelo al mediodía.
 - [El último tren de Santa Poeira](guia/assets/ultimo-trem-v2.mp4) — Rosa tiene que llamar la atención del maquinista antes de que el tren pase de largo.
 
 GPT‑6.2 Astra escribió el motor de montaje en Codex. Los ejemplos usan ilustraciones de Codex ImageGen y narración generada localmente con inemavox. Puedes renderizarlos con los archivos incluidos en el kit.
 
 ## El proceso de principio a fin
 
-1. 🧠 Divide la historia en viñetas. Elige una acción o revelación por viñeta. Pide ayuda a Astra con el modelo de solicitud del [manual práctico](PLAYBOOK.es.md).
-2. 🧠 Prepara un JPEG por escena. Graba un archivo de voz por escena y coloca ambos archivos junto al manifiesto, el archivo JSON que describe el episodio.
-3. ⚙️ Valida los archivos y genera una hoja de muestras. Comprueba cómo la cámara recorta la ilustración y dónde queda cada bocadillo.
-4. ⚙️ Renderiza el corto y comprueba la narración y los márgenes en el móvil.
+1. 🧠 Escribe en una frase lo que quieres que el público entienda. Define el gancho, las pistas y lo que conecta la acción con el desenlace.
+2. 🧠 Escribe la narración de corrido, divídela en escenas y prepara un JPEG y una grabación de voz por escena.
+3. ⚙️ Valida el manifiesto, genera una hoja de contacto y renderiza un MP4 para revisión.
+4. 🧠 Pídele a alguien que vea el montaje sin consultar tu ficha y que explique con sus propias palabras el conflicto, el mensaje y qué provoca el desenlace. Corrige lo que su respuesta haya revelado que faltaba.
+5. ⚙️ Autoriza la publicación únicamente del MP4 verificado con `conferir_mensagem.py`.
 
 ## Instalación
 
@@ -34,9 +37,9 @@ ffmpeg -version
 Ejecuta los siguientes comandos desde la raíz del repositorio.
 
 ```bash
-python motor.py episodios/eddie-devagar-v2/episodio.json --check
-python motor.py episodios/eddie-devagar-v2/episodio.json --size 540 --sheet saida/eddie-folha.jpg
-python motor.py episodios/eddie-devagar-v2/episodio.json --out saida/eddie-devagar.mp4
+python motor.py episodios/eddie-devagar-v3/episodio.json --check
+python motor.py episodios/eddie-devagar-v3/episodio.json --size 540 --sheet saida/eddie-folha.jpg
+python motor.py episodios/eddie-devagar-v3/episodio.json --out saida/eddie-devagar.mp4
 python motor.py episodios/ultimo-trem-v2/episodio.json --out saida/ultimo-trem.mp4
 ```
 

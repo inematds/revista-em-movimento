@@ -1,0 +1,65 @@
+{
+  "titulo": "A história que a vó contava",
+  "edicao": "03",
+  "cor": "#2F6B8A",
+  "cenas": [
+    {
+      "arte": "01.jpg",
+      "voz": "01.wav",
+      "texto": "Só a vó sabia contar. E se ela parasse?",
+      "segundos": 5.92
+    },
+    {
+      "arte": "02.jpg",
+      "voz": "02.wav",
+      "texto": "O dia em que o rio entrou em casa.",
+      "segundos": 3.73
+    },
+    {
+      "arte": "03.jpg",
+      "voz": "03.wav",
+      "texto": "Os filhos, a galinha e uma canoa.",
+      "segundos": 5.02
+    },
+    {
+      "arte": "04.jpg",
+      "voz": "04.wav",
+      "texto": "Ninguém nunca gravou essa história.",
+      "segundos": 6.09
+    },
+    {
+      "arte": "05.jpg",
+      "voz": "05.wav",
+      "texto": "O neto gravou a voz da vó.",
+      "segundos": 5.44,
+      "balao": "Vó, conta de novo.",
+      "balao_y": 0.02,
+      "balao_lado": "direita",
+      "balao_em": 3.56
+    },
+    {
+      "arte": "06.jpg",
+      "voz": "06.wav",
+      "texto": "Para cada parte, um desenho.",
+      "segundos": 4.64
+    },
+    {
+      "arte": "07.jpg",
+      "voz": "07.wav",
+      "texto": "Desenhos + voz = um filme.",
+      "segundos": 3.62
+    },
+    {
+      "arte": "08.jpg",
+      "voz": "08.wav",
+      "texto": "A família toda assistiu.",
+      "segundos": 4.74
+    },
+    {
+      "arte": "09.jpg",
+      "voz": "09.wav",
+      "texto": "Qual história falta gravar na sua família?",
+      "segundos": 6.21
+    }
+  ]
+}

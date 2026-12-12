@@ -1,0 +1,33 @@
+{
+  "sha256_video": "4f22981aa0471deffa3a8cd8683f301732fa77ac91db088af28e61e39705cfd4",
+  "sha256_ficha": "b68bf6a9943c80b68bec0f91214bf6ca795050e906d12206dc69428f15ebe938",
+  "revisor": "Revisor IA independente, contexto novo (12/12/2026, 3ª rodada; som lido por transcrição)",
+  "responsavel_pela_conferencia": "Claude, sessão de edição",
+  "assistiu_sem_ver_a_ficha": true,
+  "respostas": {
+    "gancho": {
+      "pergunta": "Nos primeiros 5 segundos sem som, que problema você espera ver resolvido e o que está em jogo?",
+      "resposta": "Como salvar a história antes que se perca; está em jogo a memória da família.",
+      "evidencia_no_video": "0–5 s, 'E se ela parasse?'",
+      "corresponde_a_ficha": true
+    },
+    "mensagem": {
+      "pergunta": "Depois de assistir, o que o filme te fez entender, em uma frase sua?",
+      "resposta": "Grave a história que só uma pessoa da família sabe, antes que se perca; dá até para virar filme.",
+      "evidencia_no_video": "15–45 s",
+      "corresponde_a_ficha": true
+    },
+    "causa": {
+      "pergunta": "Por que o desfecho aconteceu? Conte a sequência de causa e efeito.",
+      "resposta": "Só a avó sabia contar; Caio percebe que ninguém gravou, grava, divide em partes com um desenho cada, o computador junta e a família assiste.",
+      "evidencia_no_video": "15–38 s",
+      "corresponde_a_ficha": true
+    },
+    "desfecho": {
+      "pergunta": "O que, no final, respondeu à pergunta do começo? Aponte a cena.",
+      "resposta": "A família diante da TV e a menina com o filme no celular: 'essa história não some mais'.",
+      "evidencia_no_video": "35–45 s",
+      "corresponde_a_ficha": true
+    }
+  }
+}
